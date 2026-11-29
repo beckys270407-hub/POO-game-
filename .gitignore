@@ -1,0 +1,27 @@
+# Compiled output
+bin/
+*.class
+
+# Generated binary leaderboard
+data/
+
+# Locally dropped music tracks (keeps copyrighted audio out of the repo)
+# Use `git add -f assets/music/background.wav` only if you own the rights.
+assets/music/*.wav
+assets/music/*.au
+assets/music/*.aiff
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Temporary test files
+*Test.java
+tmp/
